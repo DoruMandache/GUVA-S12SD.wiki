@@ -20,7 +20,7 @@
 <li>Unghi mare de detecție: 130 grade;</li>
 <li>Fotodiodă tip Schottky;</li>
 <li>Dimensiuni: 11x27mm.</li>
-<li>Temperatura de operare: - 30 &deg;C ... + 85 &degC;</li>
+<li>Temperatura de operare: - 30 &deg;C ... + 85 &deg;C;</li>
 </ul>
 <br>
 
